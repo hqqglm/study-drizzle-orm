@@ -1,9 +1,11 @@
 {
-  "name": "drizzle-study",
+  "name": "drizzle-orm-study",
   "version": "1.0.0",
-  "description": "",
+  "description": "study of drizzleORM",
   "main": "index.js",
   "scripts": {
+    "lint": "oxlint src/",
+    "fmt": "prettier --write src/",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -20,6 +22,8 @@
     "@types/better-sqlite3": "^7.6.13",
     "@types/node": "^25.5.0",
     "drizzle-kit": "^0.31.10",
+    "oxlint": "^1.56.0",
+    "prettier": "^3.8.1",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
   }
